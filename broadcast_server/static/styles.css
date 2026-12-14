@@ -1,0 +1,124 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #111318;
+  color: #e6e9ef;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+}
+
+.app {
+  width: 100%;
+  max-width: 720px;
+  height: 80vh;
+  background: #181b22;
+  border: 1px solid #2b303c;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.header {
+  padding: 0.9rem 1.1rem;
+  border-bottom: 1px solid #2b303c;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.status {
+  font-size: 0.85rem;
+  color: #f59e0b;
+}
+
+.status.connected {
+  color: #10b981;
+}
+
+.status.disconnected {
+  color: #ef4444;
+}
+
+.user-bar {
+  padding: 0.6rem 1.1rem;
+  background: #14171d;
+  border-bottom: 1px solid #2b303c;
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.user-bar input,
+.composer input {
+  flex: 1;
+  background: #0f1116;
+  color: #f3f4f6;
+  border: 1px solid #323846;
+  border-radius: 6px;
+  padding: 0.5rem 0.7rem;
+  font-size: 0.95rem;
+}
+
+.user-bar input {
+  max-width: 180px;
+  flex: initial;
+}
+
+button {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.5rem 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1rem 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.msg {
+  line-height: 1.45;
+  word-break: break-word;
+}
+
+.msg.system {
+  color: #9ca3af;
+  font-style: italic;
+  font-size: 0.9rem;
+}
+
+.msg .sender {
+  font-weight: 700;
+  color: #60a5fa;
+  margin-right: 0.4rem;
+}
+
+.composer {
+  padding: 0.75rem 1.1rem;
+  border-top: 1px solid #2b303c;
+  display: flex;
+  gap: 0.5rem;
+}
